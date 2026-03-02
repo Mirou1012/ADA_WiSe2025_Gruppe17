@@ -1,0 +1,23 @@
+# Großer Datensatz - nicht auf GitHub hochladen (127 MB)
+household_power_consumption.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+.Python
+*.egg
+*.egg-info/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# VS Code / Editor
+.vscode/
+*.swp
+*.swo
